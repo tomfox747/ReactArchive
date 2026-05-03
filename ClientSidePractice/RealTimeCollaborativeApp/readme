@@ -1,0 +1,11 @@
+Think Google Docs-lite or multiplayer board.
+
+What you’ll hit:
+
+WebSockets or WebRTC
+Presence indicators
+Conflict handling in real time
+Optimistic UI updates
+
+Stretch goal:
+Make it resilient to bad network conditions.

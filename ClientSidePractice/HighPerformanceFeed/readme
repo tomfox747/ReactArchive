@@ -1,0 +1,11 @@
+Recreate a Twitter/Instagram-style feed with animations, media, and pagination.
+
+Focus areas:
+
+FlatList vs FlashList tuning
+Memoization and rendering boundaries
+Image caching strategies
+Avoiding re-renders under heavy load
+
+Stretch goal:
+Hit 60fps with complex cells and measure it using profiling tools.

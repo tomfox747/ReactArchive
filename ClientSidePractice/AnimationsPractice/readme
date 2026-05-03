@@ -1,0 +1,10 @@
+Build something interaction-first (e.g., finance dashboard, gesture-driven UI).
+
+Focus on:
+
+Reanimated (v2/3)
+Gesture Handler
+Shared values & worklets
+
+Stretch goal:
+Replicate a polished Dribbble-level interaction exactly.

@@ -1,0 +1,10 @@
+Build a reusable internal UI kit like a mini version of React Native Paper or NativeBase.
+
+What to focus on:
+
+Theming (dark mode, dynamic tokens)
+Accessibility (screen readers, contrast, font scaling)
+Cross-platform consistency (iOS vs Android quirks)
+
+Stretch goal:
+Publish it and consume it in multiple demo apps.

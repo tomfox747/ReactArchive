@@ -1,0 +1,17 @@
+This is the deep end.
+
+Use:
+
+Next.js (App Router)
+
+Focus on:
+
+Server vs client components
+Eliminating client JS
+Data fetching directly in components
+
+Why this matters:
+RSC changes how you think about “frontend vs backend.”
+
+Stretch goal:
+Minimize client bundle to near-zero for some routes.

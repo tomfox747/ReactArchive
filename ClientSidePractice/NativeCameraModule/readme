@@ -1,0 +1,13 @@
+Pick a feature that requires native code (e.g., Bluetooth, camera processing, or background services).
+
+Why this matters:
+Most senior RN devs avoid going deep into native layers—this is where you differentiate.
+
+Ideas:
+
+Custom camera module with real-time filters
+BLE device scanner + communicator
+Background geolocation tracker
+
+Stretch goal:
+Write it using the new architecture (TurboModules / JSI).

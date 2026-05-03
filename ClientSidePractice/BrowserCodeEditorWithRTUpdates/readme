@@ -1,0 +1,3 @@
+Manually implement a code editor that runs in the browser
+The editor should show realtime updates to the UI
+The UI will have a window that shows / mimics the UI that you're building

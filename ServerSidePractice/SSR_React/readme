@@ -1,0 +1,18 @@
+6. Build your own mini SSR framework (seriously)
+
+Don’t skip this—it’s one of the fastest ways to level up.
+
+Recreate a simplified version of Next.js:
+
+Request → render React to string
+Inject data
+Hydrate on client
+
+What you’ll truly understand:
+
+Hydration boundaries
+Serialization pitfalls
+Why frameworks make the tradeoffs they do
+
+Stretch goal:
+Add routing + code splitting.
